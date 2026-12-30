@@ -5,6 +5,7 @@ import { ajouterAuPanier, nombreArticles, retirerDuPanier } from "./Panier";
 import { Entete } from "./components/Entete";
 import { Catalogue } from "./components/Catalogue";
 import { Panier } from "./components/Panier";
+import { BarreFiltres } from "./components/BarreFiltres.tsx";
 
 function App() {
   const [panier, setPanier] = useState<LignePanier[]>([]);
