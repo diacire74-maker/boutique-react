@@ -1,3 +1,3 @@
 ﻿export function formatPrix(prix: number): string {
-  return ${prix.toFixed(2)} €;
+  return prix.toFixed(2) + " EUR";
 }

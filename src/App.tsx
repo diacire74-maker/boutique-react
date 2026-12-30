@@ -1,7 +1,14 @@
-import { Entete } from "./components/Entete.tsx";
+import { Entete } from "./components/Entete";
+import { Catalogue } from "./components/Catalogue";
+const catalogue: never[] = [];
 
 function App() {
-  return <Entete nombreArticles={0} />;
+  return (
+    <>
+      <Entete nombreArticles={0} />
+      <Catalogue produits={catalogue} />
+    </>
+  );
 }
 
 export default App;
