@@ -5,3 +5,7 @@
   stock: number;
   categorie: string;
 };
+export type LignePanier = {
+  produit: Produit;
+  quantite: number;
+};

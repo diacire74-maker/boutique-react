@@ -3,6 +3,7 @@ import { CarteProduit } from "./CarteProduit";
 
 type CatalogueProps = {
   produits: Produit[];
+  onAjouter: (produit: Produit) => void;
 };
 
 export function Catalogue({ produits }: CatalogueProps) {
